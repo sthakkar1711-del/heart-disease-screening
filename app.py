@@ -21,14 +21,52 @@ st.set_page_config(page_title="Heart Disease Risk Screening", page_icon="+", lay
 
 st.markdown("""
 <style>
-    .stApp { background-color: #fbfbfa; }
-    h1 { font-family: Georgia, serif; font-weight: 600; color: #1c2b33;
-         letter-spacing: -0.5px; }
-    .result-box { padding: 22px 26px; border-radius: 6px; margin-top: 8px; }
-    .flag  { background: #fdf0ed; border-left: 5px solid #c0392b; }
-    .clear { background: #eef6f0; border-left: 5px solid #27865a; }
-    .result-title { font-size: 21px; font-weight: 700; margin-bottom: 4px; }
-    .caption { color: #5a6b75; font-size: 14px; }
+    :root {
+        color-scheme: light;
+    }
+    .stApp {
+        background: linear-gradient(135deg, #fff4c2 0%, #ffd6e8 40%, #dcecff 80%, #dff8ea 100%);
+    }
+    .stApp, .stApp p, .stApp label, .stApp .caption {
+        color: #111111;
+    }
+    h1, h2, h3, h4,
+    .stMarkdown h1, .stMarkdown h2, .stMarkdown h3, .stMarkdown h4 {
+        color: #000000 !important;
+        font-family: Georgia, serif;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        text-shadow: 0 1px 1px rgba(0,0,0,0.08);
+    }
+    .result-box {
+        padding: 22px 26px;
+        border-radius: 12px;
+        margin-top: 8px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    }
+    .flag  { background: linear-gradient(90deg, #ffd9d9, #fff2f2); border-left: 6px solid #c0392b; }
+    .clear { background: linear-gradient(90deg, #dff8e8, #f3fff7); border-left: 6px solid #27865a; }
+    .result-title { font-size: 21px; font-weight: 700; margin-bottom: 4px; color: #000000; }
+    .caption { color: #4a4a4a; font-size: 14px; }
+    div.stButton > button {
+        background: linear-gradient(90deg, #6a5cff, #ff7aa2);
+        color: white;
+        border: none;
+        border-radius: 999px;
+        padding: 0.6rem 1.2rem;
+        font-weight: 700;
+        box-shadow: 0 4px 10px rgba(106, 92, 255, 0.25);
+    }
+    div.stButton > button:hover {
+        background: linear-gradient(90deg, #5b4ee0, #f35c90);
+        color: white;
+        transform: translateY(-1px);
+    }
+    div[data-testid="stMetric"] {
+        background: rgba(255, 255, 255, 0.7);
+        border-radius: 10px;
+        padding: 10px;
+    }
 </style>
 """, unsafe_allow_html=True)
 
